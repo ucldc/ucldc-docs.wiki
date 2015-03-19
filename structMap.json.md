@@ -1,0 +1,35 @@
+# structMap.json
+It's sort of like a METS structMap, but in `.json`, and without URLs.
+
+For each "complex object" in Nuxeo/Calisphere, there will be a JSON file that has information about the image.
+
+## filename
+
+The file name will be keyed off of the object ID in the public interface
+
+## file extension
+
+id-`structMap.json`
+
+## file contents
+
+The contain JSON document is a hash with an element `structMap` that has an array as its value.
+
+```js
+{ 'structMap': [] }
+```
+
+The array will be a series of content divisions
+```js
+{ 
+  'id': 'image id on IIIF server',
+  'label': 'label to display and index in solr'
+}
+```
+
+## indexing
+
+in solr, add two new fields
+
+ * `structmap_url` The URL to `structMap.json`
+ * `structmap_text` all the words from `label:` in the JSON
