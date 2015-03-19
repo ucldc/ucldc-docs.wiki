@@ -43,4 +43,4 @@ in solr, add two new fields
  * `structmap_text` all the words from `label:` in the JSON
 
 ## see also
-[structMap meeting]
+[structMap meeting](structMap meeting)
