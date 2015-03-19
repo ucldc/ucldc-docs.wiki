@@ -1,4 +1,3 @@
-# structMap.json
 It's sort of like a METS structMap, but in `.json`, and without URLs.
 
 For each "complex object" in Nuxeo/Calisphere, there will be a JSON file that has information about the image.
