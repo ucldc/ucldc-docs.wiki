@@ -1,4 +1,4 @@
-The media json file is used for the "deep harvesting" of object content into media servers for images, audio, or video from DAMS such as the UCLDC Nuxeo Shared DAMS.  Every `Image`, `Video`, and `Audio` object in Nuxeo that is harvested into Calisphere will have a `-media.json` file.
+The media json file is used for the "deep harvesting" of object content into media servers for images, audio, or video from DAMS such as the UCLDC Nuxeo Shared DAMS.  Every object in Nuxeo that is harvested into Calisphere will have a `-media.json` file.
 
 ## filename
 
@@ -19,7 +19,7 @@ example content division for a simple image object
 }
 ```
 
-Default format is image, but other formats may be specified ('video' or 'audio')
+Default format is image, but other formats may be specified (`video`, `audio` or `file`)
 ```js
 {
   'format': 'video',
