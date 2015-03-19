@@ -41,3 +41,6 @@ in solr, add two new fields
 
  * `structmap_url` The URL to `structMap.json` (if the url can be computed based on calisphere ID, then is this needed?)
  * `structmap_text` all the words from `label:` in the JSON
+
+## see also
+[structMap meeting]
