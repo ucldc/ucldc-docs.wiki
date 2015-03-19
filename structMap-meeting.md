@@ -1,7 +1,7 @@
---------
-
 UCLDC: strategizing on harvesting of complex objects
 2015-02-19
+
+![](https://github.com/ucldc/ucldc-docs/wiki/structMap.jpg)
  
 ==
  
