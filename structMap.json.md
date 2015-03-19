@@ -26,6 +26,15 @@ The array will be a series of content divisions
 }
 ```
 
+Default format is image, but other formats may be specified ('video' or 'audio')
+```js
+{
+  'format': 'video',
+  'id': 'video id on streaming server',
+  'label': 'vacation video'
+}
+```
+
 ## indexing
 
 in solr, add two new fields
