@@ -15,7 +15,10 @@ id-`structMap.json`
 The contain JSON document is a hash with an element `structMap` that has an array as its value.
 
 ```js
-{ 'structMap': [] }
+{
+ 'structMap': [],
+ 'id': ''
+}
 ```
 
 The array will be a series of content divisions
