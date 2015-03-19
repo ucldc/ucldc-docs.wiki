@@ -4,7 +4,7 @@ For each "complex object" in Nuxeo/Calisphere, there will be a JSON file that ha
 
 ## filename
 
-The file name will be keyed off of the object ID in the public interface
+The file name will be keyed off of the object ID in the public interface.
 
 ## file extension
 
@@ -39,5 +39,5 @@ Default format is image, but other formats may be specified ('video' or 'audio')
 
 in solr, add two new fields
 
- * `structmap_url` The URL to `structMap.json`
+ * `structmap_url` The URL to `structMap.json` (if the url can be computed based on calisphere ID, then is this needed?)
  * `structmap_text` all the words from `label:` in the JSON
