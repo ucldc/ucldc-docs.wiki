@@ -21,7 +21,7 @@ example content division for a simple image object
 }
 ```
 
-Default format is image, but other formats may be specified (`video`, `audio` or `file`)
+Default format is `image`, but other formats may be specified (`video`, `audio` or `file`)
 ```js
 {
   'format': 'video',
