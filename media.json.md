@@ -48,7 +48,7 @@ The array will be a series of content divisions.  No nesting of `'sturctMap':` i
 
 ## Content harvesting
 
-When `-media.json` files are submitted for publication in Calisphere, a content harvesting process is run.  The content in `'href':` will be fetched, processed, and placed in a media server.  For the default `'format': 'image'` the `'href':` property should point to a high resolution tiff file, it will be converted into JPEG2000 and loaded into a Loris-IIIF cluster.  For `audio` and `video` the `'href':` should refer to a `.mp3` or `.mp4` file that has been pre-transcoded for streaming from Amazon CloudFront.
+When `-media.json` files are submitted for publication in Calisphere, a content harvesting process is run.  The content in `'href':` will be fetched, processed, and placed in a media server.  For the default `'format': 'image'` the `'href':` property should point to a high resolution tiff file, it will be converted into JPEG2000 and loaded into a Loris-IIIF cluster.  For `audio` and `video` the `'href':` should refer to a `.mp3` or `.mp4` file that has been pre-transcoded for streaming from Amazon CloudFront.   For `file` format media; the file is stored in an S3 bucket with the key `id`.
 
 ## Indexing
 
@@ -59,7 +59,7 @@ in solr, add two new fields
 
 ## Calisphere public display
 
-The Calisphere website (and potentially other users of the solr API) will use the `'id':` properties of content divisions to calculate the URLs needed to provide access to the files on the appropriate media server.  `'label':`s will be displayed in the interface, and a keyword search will search the `structmap_text` field.
+The Calisphere website (and potentially other users of the solr API) will use the `'id':` properties of content divisions to calculate the URLs needed to provide access to the files on the appropriate media server.
 
 ## see also
 [structMap meeting](structMap meeting)
