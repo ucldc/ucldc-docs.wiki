@@ -8,7 +8,7 @@ The file name will key off of the object ID in the public interface/solr index. 
 
 ### file extension
 
-id-`media.json`
+id`-media.json`
 
 ## content division
 
