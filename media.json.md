@@ -1,10 +1,12 @@
-The media json file is used for the "deep harvesting" of object content into media servers for images, audio, or video from DAMS such as the UCLDC Nuxeo Shared DAMS.  Every object in Nuxeo that is harvested into Calisphere will have a `-media.json` file.
+# Deep Harvesting Protocol
+
+The media json file is used for the "deep harvesting" of object content into media servers for images, audio, or video from DAMS such as the UCLDC Nuxeo Shared DAMS.  Every object in Nuxeo that is harvested into Calisphere will have a `-media.json` file.  Deep harvesting should be designed in a way that it is decoupled from Nuxeo and so that it is possible to incorporate other content sources, such as legacy OAC METS, and potentially local campus DAMS.
 
 ## filename
 
-The file name will be keyed off of the object ID in the public interface/solr index. (or, keyed off the `id:` on the root content division -- then the URL to the json would need to get into the solr index)
+The file name will key off of the object ID in the public interface/solr index. (or, keyed off the `id:` on the root content division -- then the URL to the json would need to get into the solr index)
 
-## file extension
+### file extension
 
 id-`media.json`
 
