@@ -2,7 +2,7 @@ The media json file is used for the "deep harvesting" of object content into med
 
 ## filename
 
-The file name will be keyed off of the object ID in the public interface/solr index.
+The file name will be keyed off of the object ID in the public interface/solr index. (or, keyed off the `id:` on the root content division -- then the URL to the json would need to get into the solr index)
 
 ## file extension
 
@@ -31,7 +31,7 @@ Default format is image, but other formats may be specified (`video`, `audio` or
 
 ## complex object support
 
-For a complex object, include a `structMap:` element that has an array as a value.
+For a complex object, include a `structMap:` property that has an array of content divisions as a value.
 
 ```js
 {
