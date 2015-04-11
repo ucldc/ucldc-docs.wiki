@@ -46,6 +46,9 @@ For a complex object, include a `'structMap':` property that has an array of con
 
 The array will be a series of content divisions.  No nesting of `'sturctMap':` is supported in the first version of the protocol.
 
+### Metadata for sub-objects
+T.B.D., need to provide metadata for sub-objects.  In this same JSON, or include links to sub-object metadata?
+
 ## Content harvesting
 
 When `-media.json` files are submitted for publication in Calisphere, a content harvesting process is run.  The content in `'href':` will be fetched, processed, and placed in a media server.  For the default `'format': 'image'` the `'href':` property should point to a high resolution tiff file, it will be converted into JPEG2000 and loaded into a Loris-IIIF cluster.  For `audio` and `video` the `'href':` should refer to a `.mp3` or `.mp4` file that has been pre-transcoded for streaming from Amazon CloudFront.   For `file` format media; the file is stored in an S3 bucket with the key `id`.
