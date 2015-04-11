@@ -4,7 +4,7 @@ The media json file is used for the "deep harvesting" of object content into med
 
 ## Filename
 
-The file name will key off of the object ID in the public interface/solr index. (or, keyed off the `id:` on the root content division -- then the URL to the json would need to get into the solr index)
+The file name will key off of the `id:` on the root content division.
 
 ### File extension
 
