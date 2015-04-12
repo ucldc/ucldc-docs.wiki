@@ -18,3 +18,14 @@ https://registry.cdlib.org/solr/pend  <-- Full scale test harvests
 https://registry.cdlib.org/solr/test  <-- Small sample set for tests
 
 Solr runs in elastic beanstalk (maybe not test).
+
+
+# relationship to calisphere development
+
+calisphere-beta-dev.cdlib.org  -- build nightly
+ -> test-index for solr
+ -> joel’s bucket
+
+calisphere.cdlib.org -- build weekly
+ -> prod-index for solr
+ -> frozen bucket
