@@ -1,9 +1,10 @@
 # currently
 
-```
-https://registry.cdlib.org/solr        --> redirects
+
+https://registry.cdlib.org/solr        --> there is some reason this redirects.. to -->
+
 https://registry.cdlib.org/solr/query <-- 403s if incorrect or missing `X-Authentication-Token` header
-```
+
 Solr server runs on VM in UCOP datacenter.
 
 # proposed
