@@ -9,7 +9,7 @@ Solr server runs on VM in UCOP datacenter.
 
 # proposed
 
-https://registry.cdlib.org/solr  <-- some minimal page lives here / docs live here 
+https://registry.cdlib.org/solr  <-- redirects to /solr/prod/query
 
 https://registry.cdlib.org/solr/prod  <-- The published index
 
