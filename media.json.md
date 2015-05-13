@@ -17,7 +17,8 @@ example content division for a simple image object
 { 
   'href': 'full path to master image (tiff)',
   'id': 'globally unique identifier (for example nuxeo object id)',
-  'label': 'label to display and index in solr'
+  'label': 'label to display and index in solr',
+  'dimensions': '1024:1024'
 }
 ```
 
@@ -27,7 +28,8 @@ Default format is `image`, but other formats may be specified (`video`, `audio` 
   'format': 'video',
   'href': 'path to access transcoded mp4 file',
   'id': 'video id on streaming server',
-  'label': 'vacation video'
+  'label': 'vacation video',
+  'dimensions': '1024:1024'
 }
 ```
 
