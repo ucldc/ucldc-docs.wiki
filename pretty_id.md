@@ -18,4 +18,4 @@ Clean it up to look like an ARK
 
 **no**
 
-base62 encode md5 checksum of couchdb id
+md5 checksum of couchdb id
