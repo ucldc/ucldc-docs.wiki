@@ -24,6 +24,6 @@ Clean it up to look like an ARK
 
 use the uuid
 
-** no **
+**no**
 
 md5 checksum of couchdb id
