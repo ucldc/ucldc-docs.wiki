@@ -18,4 +18,12 @@ Clean it up to look like an ARK
 
 **no**
 
+## is it from Nuxeo?
+
+**yes**
+
+use the uuid
+
+** no **
+
 md5 checksum of couchdb id
