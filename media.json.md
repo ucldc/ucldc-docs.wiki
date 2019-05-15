@@ -17,7 +17,7 @@ example content division for a simple image object
 { 
   'href': 'full path to master image (tiff)',
   'id': 'globally unique identifier (for example nuxeo object id)',
-  'label': 'label to display and index in solr',
+  'metadata': { 'title': 'title of the object', '...': '...' },
   'dimensions': '1024:1024'
 }
 ```
@@ -28,7 +28,7 @@ Default format is `image`, but other formats may be specified (`video`, `audio` 
   'format': 'video',
   'href': 'path to access transcoded mp4 file',
   'id': 'video id on streaming server',
-  'label': 'vacation video',
+  'metadata': { 'title': 'vacation video', '...': '...' },
   'dimensions': '1024:1024'
 }
 ```
@@ -41,15 +41,12 @@ For a complex object, include a `'structMap':` property that has an array of con
 {
  'id': '...',
  'href': '...',
- 'label': '...',
+ 'metadata': { '...': '...' },
  'structMap': [ {} , {} ],
 }
 ```
 
 The array will be a series of content divisions.  No nesting of `'sturctMap':` is supported in the first version of the protocol.
-
-### Metadata for sub-objects
-T.B.D., need to provide metadata for sub-objects.  In this same JSON, or include links to sub-object metadata?
 
 ## Content harvesting
 
@@ -60,7 +57,7 @@ When `-media.json` files are submitted for publication in Calisphere, a content 
 in solr, add two new fields
 
  * `structmap_url` The URL to `-media.json` (if the url can be computed based on calisphere ID, then is this needed?)
- * `structmap_text` all the words from `'label':` in the JSON
+ * `structmap_text` all the words from `'metadata':` values in the JSON (not the keys).
 
 ## Calisphere public display
 
